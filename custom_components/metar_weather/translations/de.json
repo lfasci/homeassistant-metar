@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "METAR-Flughafen einrichten",
+        "description": "Gib die Flughafendaten ein und wähle die zu überwachenden Wetterbedingungen aus"
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zur METAR-Datenquelle fehlgeschlagen",
+      "invalid_airport": "Ungültiger Flughafencode oder keine Daten verfügbar"
+    },
+    "abort": {
+      "already_configured": "Dieser Flughafen ist bereits eingerichtet"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Überwachte Wetterbedingungen aktualisieren"
+      }
+    }
+  }
+}
